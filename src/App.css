@@ -1,0 +1,231 @@
+/* General layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #e4ecff);
+  font-family: 'Poppins', sans-serif;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f9faff;
+  border-left: 2px solid #e0e6f5;
+}
+
+.page-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #3b82f6, #2563eb);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  gap: 1.5rem;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+}
+
+.sidebar-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  border-radius: 15px;
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sidebar-card.dashboard {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.sidebar-card.users {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.sidebar-card.jobs {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.sidebar-card.applications {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.sidebar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  color: #111827;
+  font-size: 1.5rem;
+}
+
+.navbar button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.navbar button:hover {
+  background: #2563eb;
+}
+/* ==== Table Styling ==== */
+
+.table-container {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.table-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.custom-table thead {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: 600;
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.custom-table tr:hover {
+  background-color: #eff6ff;
+  transition: background 0.2s ease;
+}
+
+.custom-table th:first-child,
+.custom-table td:first-child {
+  border-left: 4px solid #2563eb;
+}
+
+.custom-table th:last-child,
+.custom-table td:last-child {
+  border-right: 4px solid #2563eb;
+}
+/* Table styling */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-table th, .custom-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.custom-table th {
+  background-color: #4f46e5; /* Indigo */
+  color: #fff;
+  font-weight: bold;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #f3f4f6; /* light gray stripe */
+}
+
+.custom-table tr:hover {
+  background-color: #e0e7ff; /* lighter indigo */
+}
+
+/* Status badges */
+.status-badge {
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.approved { background-color: #16a34a; } /* green */
+.status-badge.rejected { background-color: #dc2626; } /* red */
+.status-badge.pending  { background-color: #f59e0b; } /* yellow/orange */
+/* Table styling */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.custom-table th, .custom-table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.custom-table th {
+  background-color: #4f46e5; /* Indigo header */
+  color: white;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #f3f4f6;
+}
+
+.custom-table tr:hover {
+  background-color: #e0e7ff;
+}
